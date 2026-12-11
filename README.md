@@ -1,13 +1,51 @@
-TOMARE ESTO COMO UNOS APUNTES, DADO QUE ES MI PRIMER PROYECTO EN REACT Y ESTOY APRENDIENDO
+# 🎮 Tic Tac Toe React
 
-<Square value={squares[0]} onSquareClick={() => handleClick(0)} />  ANTES TENIAMOS ESTO, QUE CREABA UN CUADRADO ASIGNADOLE UN VALOR QUE EN ESTE CASO EL VALOR SE ENCUENTRA EN UN ARRAY DE CUADRADOS Y QUE EN CASO DE HACERLE CLICK LLAMARA A LA FUNCION HANDLECLICK QUE LO QUE HACE ES PASADO UN INDICE CREA UNA COPIA DEL ARRAY Y PONE UNA X EN ESE INDICE
+Aplicación web del clásico juego **Tres en Raya**, desarrollada utilizando React y JavaScript como proyecto de aprendizaje de desarrollo frontend.
 
-HEMOS CAMBIADO ESO POR UN MAP
-{squares.map((square, index) => (
-                    <Square
-                        key={index}
-                        value={square}
-                        onSquareClick={() => handleClick(index)}
-                    />
-                ))}
-ESTO LO QUE HACE ES MAPEAR EL ARRAY DE CUADRADOS TOMANDO UN INDICE Y UN CUADRADO, POR CADA UNO CREARA UN CUADRADO CON SU INDICE Y SU VALOR ASI COMO LA FUNCION AL HACERLE CLICK-
+El objetivo del proyecto es aprender los fundamentos de React mediante la construcción progresiva de un juego funcional e interactivo.
+
+## 🚀 Funcionalidades implementadas
+
+- **Tablero interactivo 3×3:** permite seleccionar las casillas para colocar X u O.
+- **Sistema de turnos:** alternancia automática entre los dos jugadores.
+- **Detección de ganador:** identifica automáticamente las combinaciones ganadoras de filas, columnas y diagonales.
+- **Detección de empate:** reconoce cuándo todas las casillas están ocupadas sin que exista un ganador.
+- **Marcador de puntuaciones:** contabiliza las victorias de cada jugador.
+- **Contador de partidas:** permite llevar un seguimiento del número de partidas iniciadas.
+- **Rotación del jugador inicial:** el perdedor comienza la siguiente partida y, en caso de empate, se alterna el jugador inicial.
+- **Reinicio de partida:** permite limpiar el tablero manteniendo las puntuaciones.
+- **Reinicio del marcador:** permite comenzar de nuevo el contador de puntuaciones.
+- **Pantalla principal:** permite acceder al modo Tres en Raya y navegar entre el menú y la partida.
+
+## 🛠️ Tecnologías utilizadas
+
+- React
+- JavaScript
+- HTML / JSX
+- CSS
+- Vite
+- Git y GitHub
+
+## 📚 Objetivo de aprendizaje
+
+Este proyecto se desarrolla con fines educativos para practicar conceptos fundamentales del desarrollo frontend:
+
+- Componentes y props.
+- Gestión del estado mediante `useState`.
+- Eventos y funciones en React.
+- Renderizado condicional.
+- Arrays, `map()` y `key`.
+- Comunicación entre componentes.
+- Estilos y diseño mediante CSS.
+- Control de versiones con Git.
+
+## 🔮 Posibles mejoras futuras
+
+- Mejorar el diseño y la experiencia visual.
+- Incorporar nuevos modos de juego.
+- Desarrollar un juego de Conecta 5.
+- Añadir nuevas funcionalidades y juegos a una pequeña colección de minijuegos.
+
+---
+
+**Proyecto en desarrollo.**
